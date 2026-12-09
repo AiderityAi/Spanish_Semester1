@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spanish Semester 1 Oral Exam: Study Set</title>
+<meta name="claude:search" content="Study set for a Semester 1 Spanish oral exam with two pages: tap-to-flip flashcards with progress tracking, and a Kahoot-style multiple choice quiz game with timer and points. Covers the same 15 questions.">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2433;--mut:#5d6677;--ac:#c2410c;--ok:#15803d;--bd:#ddd8cc;--c1:#c62839;--c2:#1368ce;--c3:#a97500;--c4:#26890c}
+@media(prefers-color-scheme:dark){:root{--bg:#161a23;--card:#222836;--ink:#eef0f5;--mut:#a3abbb;--ac:#fb923c;--ok:#4ade80;--bd:#363e52;--c1:#d6384a;--c2:#2a7fe0;--c3:#b98300;--c4:#2f9c10}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:16px 14px;display:flex;flex-direction:column;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.off{display:none!important}
+.tabs{display:flex;gap:6px;background:var(--bd);padding:4px;border-radius:12px;margin-bottom:18px}
+.tabs button{border:0;background:transparent;color:var(--ink);padding:10px 20px;border-radius:9px;font:inherit;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--ac)}
+.tabs button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style></head><body>
+<div class="tabs" role="tablist"><button role="tab" id="tab-fc" aria-selected="true">Flashcards</button><button role="tab" id="tab-qz" aria-selected="false">Quiz game</button></div>
+<style>#fc .w{width:100%;max-width:520px}#fc h1{font-size:20px;margin:0 0 4px;text-align:center}#fc .sub{color:var(--mut);font-size:14px;margin:0 0 14px;text-align:center}#fc .bar{height:8px;background:var(--bd);border-radius:6px;overflow:hidden;margin-bottom:6px}#fc .bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}#fc .stat{font-size:13px;color:var(--mut);margin-bottom:12px;display:flex;justify-content:space-between}#fc .scene{height:290px;perspective:1000px;cursor:pointer}#fc .card{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}#fc .card.flip{transform:rotateY(180deg)}#fc .face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--bd);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}#fc .back{transform:rotateY(180deg);border-color:var(--ac)}#fc .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}#fc .big{font-size:26px;font-weight:600;line-height:1.3}#fc .en{margin-top:12px;color:var(--mut);font-size:15px}#fc .hint{margin-top:16px;font-size:13px;color:var(--mut)}#fc .mark{position:absolute;top:12px;right:14px;font-size:18px}#fc .row{display:flex;gap:10px;margin-top:14px;justify-content:center;flex-wrap:wrap}#fc button{font:inherit;padding:10px 18px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--ink);cursor:pointer}#fc button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}#fc button.no{border-color:var(--ac);color:var(--ac);font-weight:600}#fc button:focus-visible,#fc input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}#fc input{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);margin-top:10px;width:70%;text-align:center}#fc .box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 18px;margin-top:20px;font-size:14px;line-height:1.6}#fc .box h2{font-size:15px;margin:0 0 6px}#fc .box ul{margin:0;padding-left:20px}#fc .done{text-align:center}#qz .w{width:100%;max-width:640px}#qz h1{font-size:22px;margin:0 0 6px;text-align:center}#qz .sub{color:var(--mut);font-size:14px;text-align:center;margin:0 0 16px}#qz .panel{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px;text-align:center}#qz button{font:inherit;padding:12px 22px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--ink);cursor:pointer}#qz button.go{background:var(--ac);color:#fff;border-color:var(--ac);font-weight:600;font-size:17px}#qz button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}#qz .top{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-bottom:8px}#qz .tbar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden;margin-bottom:14px}#qz .tbar i{display:block;height:100%;background:var(--ac);width:100%}#qz .q{font-size:24px;font-weight:600;line-height:1.3;padding:26px 14px}#qz .qe{font-size:14px;color:var(--mut);margin-top:8px;font-weight:400}#qz .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}@media(max-width:480px){#qz .grid{grid-template-columns:1fr}}#qz .opt{display:flex;align-items:center;gap:10px;text-align:left;color:#fff;border:0;min-height:84px;font-size:16px;font-weight:600;padding:12px 14px}#qz .opt .sh{font-size:22px;width:26px;flex:none;text-align:center}#qz .o0{background:var(--c1)}#qz .o1{background:var(--c2)}#qz .o2{background:var(--c3)}#qz .o3{background:var(--c4)}#qz .opt.dim{opacity:.35}#qz .opt.right{outline:4px solid var(--ink)}#qz .fb{margin-top:14px;font-size:17px;font-weight:600;min-height:48px}#qz .good{color:var(--ok)}#qz .bad{color:var(--ac)}#qz .big{font-size:44px;font-weight:700;margin:8px 0}#qz .list{text-align:left;margin:14px 0 0;padding:0;list-style:none;font-size:15px;line-height:1.7}#qz .hide{display:none}#qz .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}</style>
+<section id="fc" style="width:100%;display:flex;flex-direction:column;align-items:center">
+<div class="w">
+<h1>Spanish Semester 1 Oral Exam: 15 Questions</h1>
+<p class="sub">Say your answer out loud first. Tap the card to check it, then mark &#10003; or &times;.</p>
+<div class="bar"><i id="pb"></i></div>
+<div class="stat"><span id="pos"></span><span id="sc2"></span></div>
+<div class="scene" id="sc" role="button" tabindex="0" aria-label="Flip card"><div class="card" id="cd">
+<div class="face"><span class="mark" id="mk"></span><div class="lbl">Pregunta</div><div class="big" id="q"></div><div class="en" id="qe"></div><div class="hint">Tap to flip</div></div>
+<div class="face back"><div class="lbl">Respuesta</div><div class="big" id="a"></div><div class="en" id="ae"></div><input id="tm" placeholder="Type the time, e.g. las tres y media" style="display:none" aria-label="Time answer"></div>
+</div></div>
+<div class="row"><button id="flipb">Flip</button></div>
+<div class="row"><button class="no" id="no" aria-label="Don't know">&times; Don't know</button><button class="ok" id="yes" aria-label="Know it">&#10003; I know it</button></div>
+<div class="row"><button id="prev">&larr; Prev</button><button id="next">Next &rarr;</button><button id="shuf">Shuffle</button><button id="miss">Review missed</button><button id="rst">Reset</button></div>
+<div class="box done" id="sum" style="display:none"></div>
+<div class="box"><h2>Important things to remember for the exam</h2><ul>
+<li><b>Me gusta</b> = I like.</li><li><b>Me llamo</b> = My name is.</li><li><b>Soy de</b> = I am from.</li><li><b>Hoy</b> = Today.</li><li><b>Mañana</b> = Tomorrow.</li><li><b>Sí</b> = Yes.</li><li><b>No</b> = No.</li></ul></div>
+<div class="box"><h2>Study recommendation</h2>Practice saying every answer out loud without looking at the back. The exam picks 3 questions at random, so practice all 15.</div>
+</div>
+</section>
+<section id="qz" class="off" style="width:100%;display:flex;justify-content:center">
+<div class="w">
+<h1>Spanish Semester 1 Oral Exam: Quiz Game</h1>
+<div id="z_start" class="panel"><p class="sub">15 questions from your study sheet. Pick the correct Spanish answer. Faster answers score more points.</p>
+<p>Say the answer out loud before you tap it.</p><div class="row"><button class="go" id="z_play">Start</button></div>
+<p class="sub" style="margin-top:16px">Question 14 (the time) uses an example answer. On exam day, use the real time.</p></div>
+<div id="z_game" class="hide"><div class="top"><span id="z_n"></span><span id="z_sc"></span></div><div class="tbar"><i id="z_tb"></i></div>
+<div class="panel q" id="z_qq" aria-live="polite"></div><div class="grid" id="z_gr"></div><div class="fb" id="z_fb" aria-live="assertive"></div>
+<div class="row"><button class="go hide" id="z_nx">Next</button></div></div>
+<div id="z_end" class="panel hide"><div class="sub">Final score</div><div class="big" id="z_fs"></div><div id="z_sm"></div><ul class="list" id="z_ms"></ul>
+<div class="row"><button class="go" id="z_again">Play again</button><button id="z_missb">Practice missed only</button></div></div>
+</div>
+</section>
+<script>(function(){
+var ALL=[{"q": "¿Cuántos años tienes?", "en": "How old are you?", "a": "Yo tengo quince años.", "ena": "I am fifteen years old."}, {"q": "¿Te gusta cantar?", "en": "Do you like to sing?", "a": "Sí, me gusta cantar.", "ena": "Yes, I like to sing."}, {"q": "¿Te gusta leer libros?", "en": "Do you like to read books?", "a": "Sí, me gusta leer libros.", "ena": "Yes, I like to read books."}, {"q": "¿De dónde eres?", "en": "Where are you from?", "a": "Soy de Delaware.", "ena": "I am from Delaware."}, {"q": "¿Te gusta hablar por teléfono?", "en": "Do you like to talk on the phone?", "a": "Sí, me gusta hablar por teléfono.", "ena": "Yes, I like to talk on the phone."}, {"q": "¿Qué día es hoy?", "en": "What day is it today?", "a": "Hoy es miércoles.", "ena": "Today is Wednesday."}, {"q": "¿Cómo estás hoy?", "en": "How are you today?", "a": "Estoy bien.", "ena": "I am well."}, {"q": "¿Te gusta mirar la televisión?", "en": "Do you like to watch TV?", "a": "Sí, me gusta mirar la televisión.", "ena": "Yes, I like to watch TV."}, {"q": "¿Qué día es mañana?", "en": "What day is tomorrow?", "a": "Mañana es jueves.", "ena": "Tomorrow is Thursday."}, {"q": "¿Qué te gusta hacer?", "en": "What do you like to do?", "a": "Me gusta bailar.", "ena": "I like to dance."}, {"q": "¿Hay una cafetería en tu escuela?", "en": "Is there a cafeteria in your school?", "a": "Sí, una cafetería en tu escuela.", "ena": "Yes, a cafeteria in your school. (as written on your sheet)"}, {"q": "¿De dónde es tu padre?", "en": "Where is your father from?", "a": "Mi padre es de Delaware.", "ena": "My father is from Delaware."}, {"q": "¿Cómo te llamas?", "en": "What is your name?", "a": "Me llamo Shiah.", "ena": "My name is Shiah."}, {"q": "¿Qué hora es?", "en": "What time is it?", "a": "Son las ___ .", "ena": "Fill in the real time when you take the exam.", "time": true}, {"q": "¿Tomas el autobús para llegar a la escuela?", "en": "Do you take the bus to get to school?", "a": "No tomo el autobús para llegar a la escuela.", "ena": "I don't take the bus to get to school."}],deck=ALL.map(function(_,i){return i}),pos=0,st={},tmv="";
+try{var sv=JSON.parse(localStorage.getItem("es-oral-v2")||"{}");st=sv.st||{};tmv=sv.tm||""}catch(e){}
+function save(){try{localStorage.setItem("es-oral-v2",JSON.stringify({st:st,tm:tmv}))}catch(e){}}
+var $=function(i){return document.getElementById(i)};
+function show(){var i=deck[pos],c=ALL[i];$("cd").classList.remove("flip");
+$("q").textContent=c.q;$("qe").textContent=c.en;
+$("a").textContent=(c.time&&tmv)?"Son "+tmv+".":c.a;$("ae").textContent=c.ena;
+$("tm").style.display=c.time?"inline-block":"none";$("tm").value=tmv;
+$("mk").textContent=st[i]==1?"\u2713":(st[i]==2?"\u00d7":"");$("mk").style.color=st[i]==1?"var(--ok)":"var(--ac)";
+var k=0,m=0;for(var j in st){if(st[j]==1)k++;else m++}
+$("pos").textContent=(pos+1)+" of "+deck.length;$("sc2").textContent="\u2713 "+k+"   \u00d7 "+m+"   Left "+(ALL.length-k-m);
+$("pb").style.width=(k/ALL.length*100)+"%";
+var s=$("sum");if(k+m==ALL.length){s.style.display="block";s.textContent="All 15 reviewed: "+k+" known, "+m+" to practice. "+(m?"Tap Review missed.":"Great work!")}else s.style.display="none"}
+function go(d){pos=(pos+d+deck.length)%deck.length;show()}
+function flip(){$("cd").classList.toggle("flip")}
+function mark(v){st[deck[pos]]=v;save();if(pos<deck.length-1)go(1);else show()}
+$("sc").onclick=function(e){if(e.target.id!="tm")flip()};$("flipb").onclick=flip;
+$("sc").onkeydown=function(e){if(e.target.id!="tm"&&(e.key==" "||e.key=="Enter")){e.preventDefault();flip()}};
+$("tm").oninput=function(){tmv=this.value;save();$("a").textContent=tmv?"Son "+tmv+".":ALL[13].a};
+$("yes").onclick=function(){mark(1)};$("no").onclick=function(){mark(2)};
+$("next").onclick=function(){go(1)};$("prev").onclick=function(){go(-1)};
+$("shuf").onclick=function(){deck=ALL.map(function(_,i){return i});for(var i=deck.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=deck[i];deck[i]=deck[j];deck[j]=t}pos=0;show()};
+$("miss").onclick=function(){var d=ALL.map(function(_,i){return i}).filter(function(i){return st[i]!=1});if(d.length){deck=d;pos=0;show()}};
+$("rst").onclick=function(){st={};deck=ALL.map(function(_,i){return i});pos=0;save();show()};
+show();
+})();</script>
+<script>(function(){
+var ALL=[{"q": "¿Cuántos años tienes?", "en": "How old are you?", "a": "Yo tengo quince años.", "w": ["Yo soy quince años.", "Yo tengo quince.", "Yo tienes quince años."]}, {"q": "¿Te gusta cantar?", "en": "Do you like to sing?", "a": "Sí, me gusta cantar.", "w": ["Sí, te gusta cantar.", "Sí, me gusta cantas.", "Sí, yo cantar."]}, {"q": "¿Te gusta leer libros?", "en": "Do you like to read books?", "a": "Sí, me gusta leer libros.", "w": ["Sí, me gusta leo libros.", "Sí, me gustan leer libro.", "Sí, te gusta leer libros."]}, {"q": "¿De dónde eres?", "en": "Where are you from?", "a": "Soy de Delaware.", "w": ["Estoy de Delaware.", "Tengo de Delaware.", "Eres de Delaware."]}, {"q": "¿Te gusta hablar por teléfono?", "en": "Do you like to talk on the phone?", "a": "Sí, me gusta hablar por teléfono.", "w": ["Sí, me gusta hablo por teléfono.", "Sí, me gusta hablar en teléfono.", "Sí, te gusta hablar por teléfono."]}, {"q": "¿Qué día es hoy?", "en": "What day is it today?", "a": "Hoy es miércoles.", "w": ["Mañana es miércoles.", "Hoy está miércoles.", "Hoy tengo miércoles."]}, {"q": "¿Cómo estás hoy?", "en": "How are you today?", "a": "Estoy bien.", "w": ["Soy bien.", "Estás bien.", "Tengo bien."]}, {"q": "¿Te gusta mirar la televisión?", "en": "Do you like to watch TV?", "a": "Sí, me gusta mirar la televisión.", "w": ["Sí, me gusta miro la televisión.", "Sí, me gusta mirar el televisión.", "Sí, te gusta mirar la televisión."]}, {"q": "¿Qué día es mañana?", "en": "What day is tomorrow?", "a": "Mañana es jueves.", "w": ["Hoy es jueves.", "Mañana está jueves.", "Mañana tengo jueves."]}, {"q": "¿Qué te gusta hacer?", "en": "What do you like to do?", "a": "Me gusta bailar.", "w": ["Te gusta bailar.", "Me gusta bailo.", "Yo bailar gusta."]}, {"q": "¿Hay una cafetería en tu escuela?", "en": "Is there a cafeteria in your school?", "a": "Sí, una cafetería en tu escuela.", "w": ["Sí, es cafetería en tu escuela.", "Sí, tengo una cafetería en tu escuela.", "No, una cafetería en tu escuela."]}, {"q": "¿De dónde es tu padre?", "en": "Where is your father from?", "a": "Mi padre es de Delaware.", "w": ["Mi padre está de Delaware.", "Tu padre es de Delaware.", "Mi padre tiene de Delaware."]}, {"q": "¿Cómo te llamas?", "en": "What is your name?", "a": "Me llamo Shiah.", "w": ["Te llamo Shiah.", "Me llama Shiah.", "Yo soy llamo Shiah."]}, {"q": "¿Qué hora es?", "en": "What time is it?", "a": "Son las tres y media.", "w": ["Es las tres y media.", "Son la tres y media.", "Tengo las tres y media."]}, {"q": "¿Tomas el autobús para llegar a la escuela?", "en": "Do you take the bus to get to school?", "a": "No tomo el autobús para llegar a la escuela.", "w": ["No tomas el autobús para llegar a la escuela.", "No tomo el autobús para llego a la escuela.", "No toma el autobús para llegar a la escuela."]}],SH=["\u25b2","\u25c6","\u25cf","\u25a0"],TIME=20,Q=[],i=0,score=0,streak=0,miss=[],right=0,t0=0,tick=null,locked=false;
+var $=function(x){return document.getElementById(x)};
+function shuf(a){a=a.slice();for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t}return a}
+function begin(list){Q=shuf(list);i=0;score=0;streak=0;miss=[];right=0;$("z_start").classList.add("hide");$("z_end").classList.add("hide");$("z_game").classList.remove("hide");ask()}
+function ask(){locked=false;var c=Q[i];$("z_n").textContent="Question "+(i+1)+" of "+Q.length;$("z_sc").textContent="Score "+score+(streak>1?"  \u00b7  Streak "+streak:"");
+$("z_qq").innerHTML="";var d=document.createElement("div");d.textContent=c.q;$("z_qq").appendChild(d);var e=document.createElement("div");e.className="qe";e.textContent=c.en;$("z_qq").appendChild(e);
+var opts=shuf([c.a].concat(c.w));$("z_gr").innerHTML="";
+opts.forEach(function(o,k){var b=document.createElement("button");b.className="opt o"+k;b.innerHTML='<span class="sh">'+SH[k]+'</span><span></span>';b.lastChild.textContent=o;b.onclick=function(){pick(b,o)};b.dataset.v=o;$("z_gr").appendChild(b)});
+$("z_fb").textContent="";$("z_fb").className="fb";$("z_nx").classList.add("hide");t0=Date.now();clearInterval(tick);
+tick=setInterval(function(){var l=1-(Date.now()-t0)/(TIME*1000);$("z_tb").style.width=Math.max(0,l*100)+"%";if(l<=0){clearInterval(tick);pick(null,null)}},100)}
+function pick(b,o){if(locked)return;locked=true;clearInterval(tick);var c=Q[i],ok=o===c.a,el=(Date.now()-t0)/1000;
+var all=$("z_gr").children;for(var k=0;k<all.length;k++){var x=all[k];if(x.dataset.v===c.a)x.classList.add("right");else x.classList.add("dim");x.disabled=true}
+if(ok){var p=Math.round(1000*(1-Math.min(el,TIME)/TIME/2));score+=p;streak++;right++;$("z_fb").className="fb good";$("z_fb").textContent="Correct! +"+p+" points. "+c.a}
+else{streak=0;miss.push(c);$("z_fb").className="fb bad";$("z_fb").textContent=(o===null?"Time is up. ":"Not quite. ")+"Answer: "+c.a}
+$("z_sc").textContent="Score "+score+(streak>1?"  \u00b7  Streak "+streak:"");$("z_nx").textContent=i<Q.length-1?"Next":"See results";$("z_nx").classList.remove("hide");$("z_nx").focus()}
+$("z_nx").onclick=function(){if(i<Q.length-1){i++;ask()}else finish()};
+function finish(){$("z_game").classList.add("hide");$("z_end").classList.remove("hide");$("z_fs").textContent=score;
+$("z_sm").textContent=right+" of "+Q.length+" correct";var ul=$("z_ms");ul.innerHTML="";
+if(miss.length){var h=document.createElement("li");h.innerHTML="<b>Practice these:</b>";ul.appendChild(h);miss.forEach(function(m){var li=document.createElement("li");li.textContent=m.q+"  \u2192  "+m.a;ul.appendChild(li)})}
+$("z_missb").style.display=miss.length?"inline-block":"none"}
+$("z_play").onclick=function(){begin(ALL)};$("z_again").onclick=function(){begin(ALL)};$("z_missb").onclick=function(){begin(miss)};
+})();</script>
+<script>
+(function(){var t={fc:document.getElementById("tab-fc"),qz:document.getElementById("tab-qz")};
+function sh(n){["fc","qz"].forEach(function(k){document.getElementById(k).classList.toggle("off",k!=n);t[k].setAttribute("aria-selected",k==n)});try{history.replaceState(null,"",n=="fc"?"#flashcards":"#quiz")}catch(e){}}
+t.fc.onclick=function(){sh("fc")};t.qz.onclick=function(){sh("qz")};
+function r(){sh(location.hash=="#quiz"?"qz":"fc")}window.addEventListener("hashchange",r);r()})();
+</script></body></html>
